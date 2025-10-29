@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: #592264;
+}
+
+.app .card {
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.app .card .card-header {
+    text-align: center;
+}
+
+.app .card .card-header h1 {
+    margin-bottom: 15px;
+}
+
+.app .card .card-header img {
+    border-radius: 50%;
+}
+
+.app .card .card-header h2 {
+    margin-block: 15px;
+}
+
+/* Start Card Body */
+.app .card .card-body {
+    display: flex;
+    justify-content: space-between;
+}
+
+.app .card .card-body > div {
+    width: calc(100% / 3);
+    margin: 0 5px;
+}
+
+.app .card .card-body select {
+    width: 100%;
+    border: 2px solid #bebdbd;
+    padding: 4px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Start Card Footer */
+.app .card .card-footer {
+    margin-top: 25px;
+    width: 100%;
+    transition: .3s;
+}
+
+.app .card .card-footer button {
+    color: #fff;
+    background-color: #592264;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.app .card .card-footer button:hover {
+    transform: scale(1.02);
+    background-color: #592264f5;
+}
